@@ -1,0 +1,16 @@
+body {
+    background-color: black;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+
+}
+
+header {
+    color: white;
+    font-size: 28px;
+    margin: 250px auto;
+    font-family: "Elsie", sans-serif;
+    font-weight: bolder;
+}
